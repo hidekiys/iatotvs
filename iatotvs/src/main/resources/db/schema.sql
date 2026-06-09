@@ -1,0 +1,82 @@
+-- ============================================================
+-- SCHEMA: Sistema de Análise de Reuniões TOTVS
+-- ============================================================
+
+-- Metadados da reunião
+CREATE TABLE TB_REUNIAO (
+    ID_REUNIAO        NUMBER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    ID_MEETING        VARCHAR2(20)    NOT NULL UNIQUE,
+    DT_MEETING        TIMESTAMP       NOT NULL,
+    FORMATO_MEETING   VARCHAR2(20),                        -- VIDEO, AUDIO, PRESENCIAL
+    ID_STATUS_MEETING NUMBER,
+    STATUS_MEETING    VARCHAR2(20),                        -- COMPLETED, IN_PROGRESS
+    DURACAO_MEETING   VARCHAR2(10),                        -- HH:MM:SS
+    CODT              VARCHAR2(20),                        -- código do consultor/vendedor
+    TP_RECURSO        VARCHAR2(20),                        -- VENDAS, OPERACIONAL
+    FLG_EXTERNO       NUMBER(1)       DEFAULT 0,           -- 0=interno, 1=externo
+    DT_CRIACAO        TIMESTAMP,
+    UF                VARCHAR2(2),
+    CNAE              VARCHAR2(10),
+    NOME_UNIDADE      VARCHAR2(100),
+    NOME_SEGMENTO     VARCHAR2(100),
+    FAIXA_FATURAMENTO VARCHAR2(20),
+    DT_ULTIMA_PESQUISA TIMESTAMP,
+    NOTA_NPS          NUMBER(3),
+    DT_INGESTAO       TIMESTAMP       DEFAULT SYSTIMESTAMP -- quando foi importado
+);
+
+-- Turnos da transcrição (um registro por locutor/fala)
+CREATE TABLE TB_TRANSCRICAO (
+    ID_TRANSCRICAO    NUMBER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    ID_REUNIAO        NUMBER          NOT NULL,
+    ID_MEETING        VARCHAR2(20)    NOT NULL,
+    ORDEM             NUMBER          NOT NULL,            -- posição na conversa
+    LOCUTOR           VARCHAR2(20),                        -- "LOCUTOR 1", "LOCUTOR 49"
+    TEXTO             CLOB            NOT NULL,
+    CONSTRAINT FK_TRANSC_REUNIAO FOREIGN KEY (ID_REUNIAO)
+        REFERENCES TB_REUNIAO(ID_REUNIAO) ON DELETE CASCADE
+);
+
+-- Resultado da análise de IA por reunião
+CREATE TABLE TB_ANALISE (
+    ID_ANALISE             NUMBER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    ID_REUNIAO             NUMBER          NOT NULL UNIQUE,
+    ID_MEETING             VARCHAR2(20)    NOT NULL,
+    DT_ANALISE             TIMESTAMP       DEFAULT SYSTIMESTAMP,
+    VERSAO_MODELO          VARCHAR2(50),                   -- versão do modelo treinado
+    SCORE_GATILHO_COMPRA   NUMBER(5,4),                    -- 0.0 a 1.0
+    SCORE_INSATISFACAO     NUMBER(5,4),
+    SCORE_OPORTUNIDADE     NUMBER(5,4),
+    RESUMO_EXECUTIVO       CLOB,                           -- texto gerado pela IA
+    STATUS_ANALISE         VARCHAR2(20)    DEFAULT 'PENDENTE', -- PENDENTE, PROCESSANDO, CONCLUIDA, ERRO
+    ERRO_MSG               VARCHAR2(500),
+    CONSTRAINT FK_ANALISE_REUNIAO FOREIGN KEY (ID_REUNIAO)
+        REFERENCES TB_REUNIAO(ID_REUNIAO) ON DELETE CASCADE
+);
+
+-- Trechos específicos que ativaram cada padrão
+CREATE TABLE TB_PADRAO_DETECTADO (
+    ID_PADRAO         NUMBER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    ID_ANALISE        NUMBER          NOT NULL,
+    ID_REUNIAO        NUMBER          NOT NULL,
+    ID_TRANSCRICAO    NUMBER,                              -- trecho que originou
+    TIPO_PADRAO       VARCHAR2(30)    NOT NULL,            -- GATILHO_COMPRA, INSATISFACAO, OPORTUNIDADE, NEUTRO
+    TEXTO_TRECHO      CLOB,                                -- trecho original
+    SCORE_CONFIANCA   NUMBER(5,4),                         -- confiança do modelo
+    LOCUTOR           VARCHAR2(20),
+    ORDEM_NA_CONVERSA NUMBER,
+    CONSTRAINT FK_PADRAO_ANALISE FOREIGN KEY (ID_ANALISE)
+        REFERENCES TB_ANALISE(ID_ANALISE) ON DELETE CASCADE,
+    CONSTRAINT FK_PADRAO_REUNIAO FOREIGN KEY (ID_REUNIAO)
+        REFERENCES TB_REUNIAO(ID_REUNIAO) ON DELETE CASCADE
+);
+
+-- Índices para performance
+CREATE INDEX IDX_REUNIAO_DT       ON TB_REUNIAO(DT_MEETING);
+CREATE INDEX IDX_REUNIAO_STATUS   ON TB_REUNIAO(STATUS_MEETING);
+CREATE INDEX IDX_REUNIAO_CODT     ON TB_REUNIAO(CODT);
+CREATE INDEX IDX_REUNIAO_NPS      ON TB_REUNIAO(NOTA_NPS);
+CREATE INDEX IDX_TRANSC_REUNIAO   ON TB_TRANSCRICAO(ID_REUNIAO);
+CREATE INDEX IDX_ANALISE_STATUS   ON TB_ANALISE(STATUS_ANALISE);
+CREATE INDEX IDX_PADRAO_TIPO      ON TB_PADRAO_DETECTADO(TIPO_PADRAO);
+CREATE INDEX IDX_PADRAO_ANALISE   ON TB_PADRAO_DETECTADO(ID_ANALISE);

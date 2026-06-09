@@ -1,0 +1,2344 @@
+id_meeting,ordem,locutor,texto,label,score_heuristica,revisar
+1000376,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000071,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000266,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000069,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000262,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000240,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000411,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000460,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000391,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000036,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000478,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000171,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000062,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000396,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000160,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000407,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000018,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000429,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000382,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000107,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000140,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000227,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000051,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000241,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000345,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000346,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000437,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000394,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000466,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000191,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000121,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000411,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000294,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000123,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000197,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000082,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000174,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000025,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000384,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000381,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000121,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000455,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000231,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000055,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000264,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000402,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000415,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000029,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000458,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000176,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000276,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000184,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000103,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000192,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000423,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000456,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000027,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000201,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000494,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000147,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000088,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000068,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000306,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000019,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000048,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000374,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000257,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000055,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000331,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000146,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000097,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000413,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000313,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000393,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000399,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000334,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000111,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000413,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000066,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000160,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000288,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000366,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000075,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000197,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000355,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000398,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000457,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000237,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000131,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000262,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000005,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000247,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000028,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000387,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000408,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000182,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000258,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000450,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000048,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000163,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000026,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000022,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000348,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000161,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000046,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000289,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000050,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000438,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000307,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000411,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000046,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000005,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000056,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000288,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000491,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000321,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000419,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000273,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000078,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000088,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000262,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000334,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000493,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000469,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000336,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000185,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000284,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000119,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000471,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000447,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000143,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000356,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000439,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000203,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000265,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000376,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000306,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000031,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000367,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000245,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000137,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000187,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000399,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000463,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000093,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000363,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000366,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000124,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000309,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000245,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000185,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000035,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000008,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000326,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000183,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000149,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000113,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000304,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000015,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000085,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000016,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000227,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000038,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000433,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000021,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000365,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000012,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000346,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000083,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000070,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000143,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000030,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000087,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000144,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000307,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000365,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000274,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000060,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000153,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000392,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000324,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000016,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000290,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000051,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000479,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000305,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000272,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000292,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000283,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000333,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000145,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000120,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000349,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000088,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000271,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000241,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000356,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000293,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000143,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000410,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000199,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000326,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000400,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000276,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000431,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000385,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000283,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000049,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000019,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000166,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000203,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000256,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000176,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000292,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000105,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000030,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000317,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000348,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000422,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000428,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000426,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000090,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000464,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000281,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000250,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000339,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000207,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000035,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000308,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000467,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000256,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000270,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000363,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000033,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000054,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000232,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000483,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000261,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000246,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000311,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000230,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000474,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000356,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000152,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000358,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000335,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000092,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000411,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000304,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000131,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000215,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000466,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000255,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000291,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000290,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000432,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000351,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000239,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000239,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000495,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000241,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000497,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000106,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000033,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000464,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000238,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000189,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000453,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000011,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000077,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000375,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000162,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000279,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000194,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000476,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000444,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000254,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000168,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000422,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000233,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000435,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000227,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000132,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000241,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000037,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000271,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000076,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000031,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000498,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000169,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000288,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000255,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000469,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000412,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000289,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000062,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000191,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000246,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000228,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000033,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000296,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000254,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000312,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000136,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000458,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000442,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000196,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000365,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000336,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000417,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000312,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000320,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000412,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000074,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000277,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000126,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000417,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000095,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000354,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000340,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000083,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000388,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000357,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000446,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000085,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000110,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000051,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000242,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000060,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000247,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000101,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000294,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000117,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000481,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000080,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000180,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000135,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000292,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000025,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000064,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000039,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000359,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000265,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000378,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000383,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000453,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000097,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000390,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000325,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000248,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000122,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000270,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000393,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000389,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000497,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000280,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000087,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000138,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000066,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000065,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000211,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000246,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000153,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000039,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000223,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000454,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000404,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000254,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000376,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000397,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000139,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000440,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000085,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000079,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000474,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000240,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000275,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000165,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000039,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000420,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000019,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000196,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000293,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000072,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000420,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000387,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000406,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000135,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000436,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000279,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000196,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000144,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000440,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000369,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000104,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000084,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000450,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000216,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000354,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000006,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000351,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000287,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000220,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000215,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000405,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000160,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000498,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000006,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000010,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000328,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000047,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000056,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000010,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000244,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000212,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000131,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000372,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000070,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000179,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000159,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000017,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000313,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000004,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000101,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000328,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000442,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000048,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000034,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000093,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000227,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000172,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000226,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000371,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000401,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000044,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000151,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000464,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000090,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000285,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000390,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000350,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000155,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000488,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000195,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000045,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000213,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000273,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000156,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000026,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000057,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000397,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000158,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000339,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000472,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000002,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000371,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000337,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000225,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000399,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000406,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000007,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000061,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000404,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000359,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000304,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000374,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000334,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000252,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000322,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000363,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000221,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000392,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000379,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000366,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000013,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000217,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000161,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000059,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000118,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000223,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000461,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000455,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000314,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000103,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000439,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000475,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000311,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000245,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000345,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000132,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000349,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000406,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000373,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000156,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000359,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000345,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000061,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000058,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000150,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000249,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000091,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000123,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000403,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000085,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000369,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000472,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000109,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000036,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000023,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000428,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000207,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000293,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000338,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000455,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000132,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000203,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000270,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000487,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000171,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000021,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000316,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000071,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000462,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000185,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000253,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000308,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000056,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000317,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000059,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000316,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000115,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000493,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000266,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000154,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000428,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000433,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000347,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000147,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000261,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000464,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000264,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000252,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000143,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000288,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000447,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000120,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000240,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000195,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000343,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000335,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000230,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000441,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000064,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000213,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000382,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000139,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000347,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000395,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000483,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000236,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000272,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000006,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000496,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000246,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000165,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000036,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000008,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000433,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000192,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000121,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000303,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000142,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000202,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000313,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000118,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000497,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000235,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000126,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000465,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000031,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000055,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000012,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000337,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000361,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000465,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000169,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000270,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000391,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000157,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000339,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000108,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000182,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000492,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000258,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000009,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000170,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000220,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000420,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000387,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000303,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000364,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000275,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000314,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000421,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000399,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000368,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000168,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000161,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000151,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000463,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000096,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000421,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000206,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000179,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000251,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000283,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000268,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000006,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000192,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000282,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000445,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000369,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000297,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000484,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000111,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000283,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000387,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000070,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000329,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000248,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000409,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000193,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000303,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000204,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000102,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000396,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000413,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000260,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000159,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000283,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000227,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000118,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000250,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000022,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000014,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000395,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000312,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000180,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000484,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000160,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000188,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000184,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000475,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000242,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000044,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000388,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000347,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000482,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000054,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000263,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000139,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000391,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000284,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000386,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000289,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000409,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000495,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000076,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000292,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000384,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000324,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000273,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000489,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000214,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000225,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000499,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000257,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000366,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000481,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000089,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000141,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000212,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000383,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000274,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000166,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000301,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000193,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000460,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000340,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000013,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000448,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000358,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000066,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000009,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000171,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000138,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000281,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000115,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000079,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000294,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000037,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000467,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000078,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000058,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000364,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000257,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000383,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000052,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000364,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000372,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000245,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000315,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000299,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000023,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000489,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000367,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000072,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000244,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000313,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000493,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000263,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000227,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000090,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000123,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000264,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000313,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000459,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000373,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000458,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000157,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000377,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000152,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000259,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000114,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000199,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000498,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000008,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000011,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000160,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000107,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000281,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000016,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000450,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000095,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000340,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000267,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000243,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000065,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000225,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000373,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000266,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000217,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000373,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000137,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000040,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000371,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000140,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000070,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000053,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000308,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000353,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000013,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000349,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000198,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000237,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000486,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000256,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000280,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000147,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000418,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000238,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000459,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000072,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000183,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000314,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000237,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000075,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000100,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000441,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000441,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000452,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000204,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000052,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000326,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000274,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000252,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000297,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000374,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000108,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000410,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000329,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000429,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000017,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000279,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000309,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000164,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000104,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000354,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000004,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000465,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000141,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000224,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000381,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000360,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000394,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000341,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000321,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000325,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000484,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000353,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000063,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000408,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000341,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000005,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000029,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000448,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000445,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000381,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000062,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000099,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000327,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000003,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000022,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000355,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000442,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000420,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000200,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000490,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000152,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000435,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000470,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000432,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000382,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000245,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000208,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000014,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000290,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000468,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000457,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000078,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000164,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000276,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000076,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000301,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000332,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000007,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000232,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000221,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000405,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000352,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000152,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000299,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000481,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000184,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000138,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000172,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000206,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000484,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000332,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000432,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000371,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000123,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000202,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000114,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000426,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000231,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000364,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000267,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000063,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000113,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000085,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000493,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000306,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000319,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000442,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000444,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000286,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000388,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000001,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000188,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000264,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000081,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000222,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000153,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000220,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000209,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000075,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000177,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000400,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000067,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000217,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000268,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000080,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000147,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000455,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000302,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000293,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000469,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000348,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000390,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000328,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000244,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000043,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000026,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000486,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000283,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000127,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000451,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000195,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000221,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000340,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000269,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000473,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000445,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000035,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000327,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000445,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000199,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000077,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000421,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000099,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000323,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000309,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000190,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000353,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000133,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000352,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000131,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000055,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000174,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000450,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000360,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000387,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000310,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000053,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000076,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000445,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000096,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000079,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000146,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000275,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000118,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000040,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000485,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000050,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000111,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000041,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000323,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000496,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000227,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000292,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000404,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000210,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000412,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000464,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000235,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000494,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000450,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000261,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000236,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000446,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000158,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000029,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000138,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000044,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000478,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000091,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000106,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000293,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000211,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000170,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000178,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000131,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000271,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000308,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000279,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000292,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000234,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000034,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000413,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000394,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000357,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000215,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000016,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000030,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000493,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000312,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000047,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000190,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000059,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000179,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000265,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000040,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000021,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000276,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000492,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000071,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000198,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000097,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000440,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000087,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000229,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000495,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000207,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000412,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000380,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000127,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000406,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000058,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000398,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000147,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000118,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000462,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000499,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000434,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000055,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000124,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000134,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000452,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000377,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000252,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000046,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000496,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000234,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000226,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000196,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000495,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000124,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000310,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000032,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000071,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000100,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000003,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000034,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000420,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000158,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000230,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000295,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000304,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000411,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000171,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000349,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000092,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000000,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000124,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000063,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000382,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000308,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000229,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000360,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000315,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000114,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000067,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000088,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000117,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000449,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000481,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000169,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000162,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000321,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000477,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000262,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000037,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000154,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000099,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000195,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000083,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000101,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000188,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000015,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000211,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000286,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000234,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000017,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000243,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000028,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000425,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000112,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000055,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000052,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000163,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000372,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000110,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000367,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000259,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000109,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000352,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000351,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000343,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000152,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000185,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000460,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000003,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000287,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000164,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000318,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000214,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000115,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000477,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000307,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000424,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000280,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000376,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000019,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000417,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000289,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000256,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000068,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000044,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000415,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000023,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000240,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000405,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000431,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000367,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000285,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000082,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000498,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000205,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000067,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000444,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000253,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000209,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000071,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000128,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000394,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000114,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000396,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000162,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000354,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000018,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000175,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000398,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000125,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000327,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000475,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000436,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000388,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000291,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000449,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000062,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000014,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000084,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000437,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000127,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000243,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000014,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000223,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000490,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000286,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000166,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000243,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000463,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000135,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000235,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000145,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000076,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000452,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000133,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000098,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000033,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000170,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000382,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000233,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000314,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000127,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000338,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000085,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000342,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000004,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000269,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000173,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000300,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000151,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000441,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000027,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000345,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000135,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000272,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000137,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000444,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000464,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000438,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000451,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000201,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000385,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000094,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000386,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000355,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000266,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000487,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000378,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000210,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000039,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000437,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000168,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000379,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000325,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000109,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000475,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000204,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000082,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000197,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000337,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000334,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000275,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000194,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000181,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000175,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000451,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000251,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000343,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000162,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000287,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000255,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000400,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000070,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000253,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000491,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000404,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000013,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000377,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000002,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000273,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000342,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000136,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000446,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000274,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000456,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000322,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000013,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000300,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000409,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000172,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000377,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000275,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000415,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000296,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000471,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000244,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000394,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000189,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000103,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000093,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000172,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000138,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000012,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000080,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000088,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000240,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000045,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000065,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000220,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000469,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000219,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000295,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000043,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000034,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000195,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000189,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000046,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000207,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000214,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000019,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000436,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000342,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000203,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000237,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000268,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000365,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000494,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000218,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000123,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000385,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000096,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000040,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000046,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000046,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000129,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000455,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000214,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000258,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000422,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000216,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000396,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000188,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000459,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000176,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000482,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000056,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000455,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000343,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000284,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000466,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000126,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000076,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000216,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000468,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000076,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000254,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000497,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000317,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000483,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000374,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000210,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000166,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000420,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000341,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000211,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000087,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000239,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000472,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000105,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000246,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000157,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000317,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000223,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000023,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000136,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000366,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000114,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000440,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000162,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000054,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000116,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000084,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000370,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000487,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000217,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000146,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000487,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000173,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000263,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000142,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000276,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000488,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000042,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000363,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000422,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000037,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000356,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000158,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000122,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000167,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000468,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000010,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000480,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000096,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000077,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000426,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000315,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000156,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000001,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000181,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000061,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000219,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000294,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000123,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000011,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000102,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000332,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000120,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000117,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000137,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000171,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000103,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000044,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000007,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000391,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000230,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000258,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000064,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000212,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000443,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000333,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000025,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000356,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000263,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000106,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000293,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000063,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000302,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000438,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000284,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000111,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000337,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000453,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000297,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000141,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000333,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000007,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000274,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000024,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000345,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000336,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000143,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000488,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000430,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000081,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000120,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000034,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000128,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000325,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000357,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000231,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000069,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000186,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000073,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000105,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000011,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000234,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000424,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000082,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000186,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000011,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000245,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000231,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000253,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000426,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000359,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000380,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000455,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000257,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000100,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000483,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000298,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000261,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000106,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000397,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000001,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000147,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000004,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000244,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000057,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000489,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000231,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000482,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000280,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000217,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000262,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000299,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000318,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000206,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000280,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000226,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000317,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000049,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000147,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000300,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000464,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000172,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000295,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000238,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000145,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000144,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000329,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000405,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000471,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000404,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000059,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000389,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000229,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000210,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000093,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000156,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000195,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000122,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000083,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000378,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000446,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000101,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000192,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000343,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000346,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000050,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000458,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000346,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000108,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000141,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000050,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000423,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000213,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000034,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000492,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000350,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000348,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000075,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000386,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000047,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000079,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000170,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000090,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000032,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000119,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000399,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000415,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000260,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000018,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000214,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000400,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000201,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000069,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000213,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000442,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000279,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000435,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000366,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000163,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000047,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000256,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000443,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000204,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000438,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000052,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000240,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000330,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000164,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000289,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000198,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000484,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000419,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000381,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000162,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000259,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000003,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000305,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000103,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000104,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000014,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000142,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000074,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000249,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000186,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000318,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000175,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000211,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000087,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000376,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000324,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000043,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000135,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000461,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000232,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000134,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000002,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000424,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000409,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000386,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000041,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000113,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000268,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000406,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000345,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000028,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000003,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000127,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000118,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000196,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000438,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000200,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000308,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000497,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000227,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000158,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000344,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000314,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000407,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000264,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000067,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000222,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000370,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000352,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000180,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000259,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000397,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000402,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000153,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000092,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000072,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000199,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000408,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000307,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000338,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000063,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000319,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000144,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000430,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000057,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000338,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000020,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000090,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000208,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000238,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000483,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000470,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000254,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000213,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000126,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000142,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000461,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000280,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000336,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000346,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000499,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000262,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000266,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000217,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000493,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000286,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000362,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000459,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000339,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000449,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000466,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000382,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000330,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000290,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000311,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000419,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000427,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000078,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000143,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000287,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000220,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000460,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000126,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000332,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000201,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000247,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000155,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000262,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000185,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000177,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000328,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000328,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000085,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000319,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000139,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000315,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000452,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000448,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000210,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000005,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000142,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000269,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000259,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000021,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000161,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000298,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000499,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000140,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000053,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000480,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000482,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000374,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000432,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000456,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000012,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000020,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000313,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000355,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000336,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000444,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000433,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000031,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000103,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000203,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000447,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000112,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000002,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000411,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000338,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000048,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000066,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000117,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000413,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000243,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000470,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000426,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000333,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000385,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000421,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000256,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000481,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000198,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000166,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000407,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000272,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000344,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000068,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000055,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000169,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000035,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000089,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000053,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000249,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000100,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000472,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000149,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000485,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000042,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000436,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000262,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000026,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000368,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000219,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000473,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000318,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000181,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000319,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000315,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000306,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000273,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000282,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000451,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000069,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000249,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000148,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000116,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000083,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000104,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000117,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000127,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000335,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000249,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000411,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000472,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000095,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000178,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000001,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000246,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000009,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000251,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000178,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000156,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000352,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000029,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000092,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000170,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000275,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000396,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000277,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000174,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000105,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000084,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000229,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000024,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000224,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000322,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000327,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000273,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000175,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000065,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000105,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000192,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000271,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000459,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000186,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000301,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000039,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000057,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000328,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000229,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000176,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000150,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000353,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000495,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000025,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000218,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000319,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000418,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000389,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000298,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000390,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000447,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000198,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000416,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000226,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000039,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000082,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000053,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000130,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000086,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000080,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000430,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000028,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000492,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000243,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000257,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000305,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000274,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000232,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000480,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000364,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000402,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000130,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000038,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000063,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000112,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000429,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000068,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000283,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000092,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000006,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000351,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000298,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000218,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000247,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000434,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000272,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000347,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000336,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000437,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000226,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000282,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000329,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000338,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000375,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000339,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000111,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000199,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000030,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000242,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000318,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000463,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000348,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000408,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000276,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000453,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000304,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000065,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000122,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000220,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000196,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000051,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000365,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000333,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000117,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000043,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000395,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000449,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000454,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000389,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000409,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000398,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000032,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000169,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000089,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000091,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000159,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000095,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000194,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000341,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000225,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000310,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000448,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000477,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000150,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000491,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000276,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000478,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000326,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000101,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000352,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000478,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000188,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000127,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000174,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000002,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000151,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000350,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000157,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000032,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000475,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000050,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000270,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000308,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000057,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000135,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000268,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000434,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000434,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000061,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000228,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000391,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000121,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000470,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000465,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000474,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000183,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000054,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000081,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000177,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000043,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000080,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000051,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000236,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000419,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000471,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000337,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000299,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000009,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000362,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000337,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000437,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000349,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000418,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000439,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000154,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000219,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000317,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000437,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000269,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000234,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000249,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000237,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000049,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000097,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000453,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000291,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000368,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000154,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000377,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000020,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000424,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000473,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000009,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000108,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000387,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000381,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000306,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000030,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000230,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000497,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000159,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000106,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000107,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000384,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000356,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000221,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000232,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000482,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000063,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000177,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000128,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000486,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000058,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000498,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000318,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000370,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000068,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000054,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000467,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000070,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000342,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000291,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000458,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000095,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000148,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000497,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000039,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000432,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000237,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000115,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000231,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000378,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000010,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000326,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000165,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000094,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000303,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000040,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000036,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000395,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000435,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000466,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000081,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000468,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000433,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000325,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000134,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000150,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000244,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000368,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000427,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000045,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000404,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000384,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000477,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000224,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000040,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000144,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000301,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000414,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000311,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000476,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000066,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000053,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000021,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000384,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000164,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000211,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000189,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000215,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000015,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000014,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000449,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000285,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000132,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000430,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000199,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000376,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000222,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000125,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000431,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000453,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000485,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000454,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000098,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000198,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000332,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000018,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000371,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000351,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000436,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000259,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000359,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000136,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000201,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000183,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000361,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000038,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000329,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000187,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000252,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000023,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000022,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000198,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000155,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000021,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000288,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000197,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000434,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000485,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000350,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000462,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000383,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000190,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000089,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000395,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000394,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000483,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000340,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000222,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000261,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000277,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000400,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000194,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000476,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000010,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000330,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000038,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000024,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000183,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000032,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000460,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000007,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000116,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000221,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000246,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000371,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000488,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000490,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000342,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000290,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000364,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000423,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000398,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000091,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000449,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000197,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000403,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000146,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000444,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000073,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000249,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000182,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000490,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000323,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000106,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000389,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000489,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000084,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000156,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000363,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000174,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000373,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000241,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000485,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000380,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000186,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000440,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000091,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000451,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000489,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000455,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000425,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000167,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000104,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000040,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000392,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000098,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000473,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000045,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000457,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000137,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000187,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000194,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000405,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000472,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000052,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000297,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000275,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000368,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000447,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000481,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000403,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000058,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000058,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000159,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000122,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000110,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000189,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000385,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000295,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000051,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000181,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000365,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000451,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000340,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000002,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000361,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000372,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000472,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000316,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000238,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000033,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000153,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000056,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000321,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000242,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000193,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000448,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000315,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000215,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000261,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000208,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000267,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000101,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000330,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000019,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000477,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000468,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000239,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000446,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000330,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000093,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000303,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000278,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000219,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000054,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000066,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000190,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000284,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000201,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000057,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000208,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000189,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000195,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000471,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000167,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000164,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000223,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000269,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000130,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000005,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000499,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000418,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000319,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000154,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000062,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000454,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000093,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000266,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000130,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000470,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000151,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000338,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000064,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000226,1,LOCUTOR 2,"Eu queria, mas preciso conversar com meu sócio.",NEUTRO,0.95,0
+1000137,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000256,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000230,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000055,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000071,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000285,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000079,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000229,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000168,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000251,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000032,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000038,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000081,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000355,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000099,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000165,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000012,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000474,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000480,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000157,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000122,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000062,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000133,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000248,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000201,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000282,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000490,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000357,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000175,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000221,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000299,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000180,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000248,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000375,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000050,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000075,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000274,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000023,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000278,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000294,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000109,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000133,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000461,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000042,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000075,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000311,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000121,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000281,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000409,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000474,5,LOCUTOR 2,Pode mandar. A gente revisa e volta.,NEUTRO,0.95,0
+1000217,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000396,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000287,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000269,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000347,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000432,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000380,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000240,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000041,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000477,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000190,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000103,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000093,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000499,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000080,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000348,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000088,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000018,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000499,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000369,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000078,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000387,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000081,1,LOCUTOR 2,Boa tarde! A gente está querendo conversar sobre novas soluções.,NEUTRO,0.95,0
+1000454,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000109,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000466,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000181,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000496,6,LOCUTOR 1,Perfeito. Vou conectar você com nosso time técnico.,NEUTRO,0.95,0
+1000200,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000427,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000056,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000209,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000335,3,LOCUTOR 2,Amanhã a gente pode ter uma resposta.,NEUTRO,0.95,0
+1000402,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000463,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000326,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000111,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000265,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000125,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000484,0,LOCUTOR 1,Qual é o preço?,NEUTRO,0.95,0
+1000083,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000165,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000202,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000127,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000314,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000461,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000472,3,LOCUTOR 2,A gente atua em varejo há 10 anos. Temos 15 lojas em São Paulo.,NEUTRO,0.95,0
+1000203,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000071,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000030,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000407,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000017,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000355,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000079,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000367,4,LOCUTOR 1,Vou enviar a proposta formal.,GATILHO_COMPRA,0.99,0
+1000437,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000049,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000448,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000372,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000480,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000098,7,LOCUTOR 2,"Sim, mas é manual em muitos pontos.",INSATISFACAO,0.99,0
+1000443,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000284,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000344,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000079,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000243,4,LOCUTOR 1,"Se após 60 dias vocês não veem resultado, não cobramos nada.",GATILHO_COMPRA,0.99,0
+1000330,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000360,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000096,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0
+1000031,2,LOCUTOR 1,Perfeito! Me conta sobre seu negócio.,NEUTRO,0.95,0
+1000474,0,LOCUTOR 1,Vocês querem fazer um teste?,NEUTRO,0.95,0
+1000480,3,LOCUTOR 2,A gente oferece 60 dias de trial gratuito.,GATILHO_COMPRA,0.99,0
+1000450,0,LOCUTOR 1,Boa tarde! Obrigado por vir.,NEUTRO,0.95,0
+1000149,4,LOCUTOR 1,"Sim, exatamente.",NEUTRO,0.95,0
+1000415,1,LOCUTOR 2,Como funciona?,NEUTRO,0.95,0
+1000490,1,LOCUTOR 2,Trabalhamos com pacotes customizados. Uns 15 a 20 mil por mês.,GATILHO_COMPRA,0.99,0
+1000004,6,LOCUTOR 1,Vocês usam alguma ferramenta?,NEUTRO,0.95,0
+1000469,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000091,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000447,6,LOCUTOR 1,Temos confiança no que fazemos.,NEUTRO,0.95,0
+1000181,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000340,5,LOCUTOR 2,Quanto tempo leva?,NEUTRO,0.95,0
+1000404,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000072,5,LOCUTOR 2,Controle de inventário. A gente perde muito tempo com isso.,INSATISFACAO,0.5,1
+1000297,2,LOCUTOR 1,E se não der certo?,NEUTRO,0.95,0
+1000162,6,LOCUTOR 1,Uns 30 dias no máximo.,NEUTRO,0.95,0
+1000452,2,LOCUTOR 1,Quando conseguem conversar?,NEUTRO,0.95,0
+1000422,5,LOCUTOR 2,Isso muda bastante a conversa.,GATILHO_COMPRA,0.99,0
+1000155,4,LOCUTOR 1,E qual é o principal desafio?,OPORTUNIDADE,0.99,0
+1000078,7,LOCUTOR 2,E qual é o resultado?,NEUTRO,0.95,0
+1000285,3,LOCUTOR 2,Integra com os sistemas que a gente tem?,NEUTRO,0.95,0
+1000049,0,LOCUTOR 1,A nossa solução conecta todas as lojas em uma plataforma.,NEUTRO,0.95,0
+1000331,2,LOCUTOR 1,A gente oferece uma plataforma integrada.,NEUTRO,0.95,0

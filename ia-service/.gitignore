@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.pyc
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+ENV/
+
+# Modelo treinado (arquivos grandes — gere localmente com treinar_combinado.py)
+models/bertimbau_finetuned/model.safetensors
+models/bertimbau_finetuned/pytorch_model.bin
+models/bertimbau_finetuned/model.bin
+
+# Dados de treino (podem ser grandes e conter dados sensíveis)
+data/rotulados/reais_rotulados_auto.csv
+data/rotulados/reais_para_rotular.csv
+data/rotulados/reais_preview.html
+
+# Arquivos de ambiente
+.env
+.env.local
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
